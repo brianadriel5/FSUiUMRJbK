@@ -1,0 +1,8 @@
+from random import randint
+
+result = []
+
+for _ in range(10):
+    result.append(randint(1, 100))
+
+print(result)
